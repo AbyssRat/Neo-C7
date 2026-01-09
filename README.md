@@ -1,6 +1,6 @@
-# React routing
+# React routing bootstrap-el
 
-egyszerű navigációs feladat, amelyben három lap között lehet váltani
+egyszerű navigációs feladat, amelyben három oldal között lehet váltani
 
 ## Telepítés
 
