@@ -1,11 +1,13 @@
 # React routing bootstrap-el
 
-egyszerű navigációs feladat, amelyben három oldal között lehet váltani
+egyszerű navigációs feladat, amelyben három oldal között lehet váltani (`Home`, `Contact`, `About`)
 
-## Telepítés
+## Létrehozás/Telepítés
 
-```jsx
-npm i react-router-dom
+```javascript
+npm create vite@latest projectname
+cd projectname
+npm i react-router-dom react-bootstrap bootstrap axios
 ```
 
 ## BrowserRouter
